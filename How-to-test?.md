@@ -29,7 +29,10 @@ Steps to consume the services.
    <img width="421" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/eeb4b920-cac2-4e12-bf1e-2e3c82cfdbd2">
 
 5. Run the spring boot app
-6. Test the diferent services
+
+   <img width="901" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/96e29640-2a51-4237-93a6-19299bfc05c8">
+
+6. Test the diferent services with te collection
 
 or
 
