@@ -17,6 +17,7 @@ Steps to consume the services.
 4. Open the terminal and run the commands: 
 * mvn clean
 * mvn compile
+
    <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/01b79d97-3592-402a-973e-0b4bc98aaeeb">
 
 5. Update the project 
