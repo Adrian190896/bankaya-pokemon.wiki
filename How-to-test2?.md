@@ -45,8 +45,8 @@ Steps to consume the services.
     ![SoapUI](https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/705ad904-c3e1-4058-97ff-43584966a454)
 
 10. Test the services 
- 
-   <img width="1257" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/34a03b29-5481-4500-b43f-49114d573a21">
+
+    <img width="1257" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/34a03b29-5481-4500-b43f-49114d573a21">
   
 11. Open the h2 console go to http://localhost:8080/h2-console and make sure you have the following configuration, the Password is password and click on Connect 
 
@@ -54,7 +54,7 @@ Steps to consume the services.
 
 12. Click on the table and then click the green execute button and you can see the request logs.
 
-   <img width="692" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/b026c6f6-2658-48e6-9d5a-fea9521267ac">
+    <img width="692" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/b026c6f6-2658-48e6-9d5a-fea9521267ac">
 
 
 
