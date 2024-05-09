@@ -17,10 +17,9 @@ Steps to consume the services.
    <img width="428" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/66b08c82-8e3c-4245-9534-78c1aff4fb94">
 
 4. Open the terminal and run the commands in the root project: 
-* mvn clean
 * mvn clean install
 
-   <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/01b79d97-3592-402a-973e-0b4bc98aaeeb">
+   <img width="1253" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/d6536e99-5a40-488d-8d08-6bb2effaf959">
 
 5. Update the project 
 
