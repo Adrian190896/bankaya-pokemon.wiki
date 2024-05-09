@@ -32,11 +32,14 @@ Steps to consume the services.
 
    <img width="901" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/96e29640-2a51-4237-93a6-19299bfc05c8">
 
+
 7. Open the next url in your favorite explorer: http://localhost:8080/ws/pokemonBankaya.wsdl and if you see the wsdl the project works 
    
    <img width="1227" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/8d3c73d0-eb21-4e1c-a5e4-48fe6692dac4">
 
 8. Test the diferent services with the Postman collection, you can find in src/main/resources/Bankaya pokemon.postman_collection
+
+   [Bankaya pokemon.postman_collection.json](https://github.com/Adrian190896/bankaya-pokemon/files/15257339/Bankaya.pokemon.postman_collection.json)
 
    <img width="880" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/495bb06d-0fbe-47bd-9c90-cc1e687d7e96">
 
