@@ -14,7 +14,7 @@ Steps to consume the services.
 
 3. Import the project in Springboot (you need to have jdk17 installed in your computer)
 
-   <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/e358b4c5-e0b3-4fc4-9e15-b36828de279d">
+   <img width="428" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/66b08c82-8e3c-4245-9534-78c1aff4fb94">
 
 4. Open the terminal and run the commands: 
 * mvn clean
