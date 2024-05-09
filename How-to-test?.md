@@ -31,9 +31,6 @@ Steps to consume the services.
 
 6. Run the spring boot app
 
-   ![SoapUI](https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/3f5307b4-015c-4150-8410-84ceaf0bf430)
-
-
    <img width="901" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/96e29640-2a51-4237-93a6-19299bfc05c8">
 
 7. Open the next url in your favorite explorer: http://localhost:8080/ws/pokemonBankaya.wsdl and if you see the wsdl the project works 
