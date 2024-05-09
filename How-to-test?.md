@@ -8,8 +8,19 @@ Steps to consume the services.
    <img width="455" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/4d6e4b7e-aa7e-4612-93e1-05c0d8f4c7f7">
 
 2. Change to master branch: git checkout master 
-3. Open the project in Springboot (you need to have jdk17 installed in your computer)
-4. Open the terminal and run: mvn clean, mvn compile
+   <img width="455" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/ee20e686-a625-4957-9624-b6bed18a0e47">
+
+3. Import the project in Springboot (you need to have jdk17 installed in your computer)
+   <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/e358b4c5-e0b3-4fc4-9e15-b36828de279d">
+
+4. Open the terminal and run: mvn clean and mvn compile
+   <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/01b79d97-3592-402a-973e-0b4bc98aaeeb">
+
+5. Update the project 
+   <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/0c247b0b-2f1b-4e75-89d6-9bb688a323f0">
+   
+   <img width="421" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/eeb4b920-cac2-4e12-bf1e-2e3c82cfdbd2">
+
 5. Run the spring boot app
 6. Test the diferent services
 
