@@ -42,8 +42,7 @@ Steps to consume the services.
    <img width="880" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/495bb06d-0fbe-47bd-9c90-cc1e687d7e96">
 
 9. If you have SoapUI open it and click on SOAP, write the project name and in initial WSDL paste http://localhost:8080/ws/pokemonBankaya.wsdl and click on OK
-
-  ![SoapUI](https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/705ad904-c3e1-4058-97ff-43584966a454)
+    ![SoapUI](https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/705ad904-c3e1-4058-97ff-43584966a454)
 
 10. Test the services 
  
