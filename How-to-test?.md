@@ -66,7 +66,7 @@ After the step 2 you can open the terminal in the project root and run the docke
 
   <img width="1255" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/5232859f-4297-4b7f-9a43-849f0e42a006">
 
-
+And then go to the step 7
 
 
 
