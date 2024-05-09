@@ -26,6 +26,7 @@ Steps to consume the services.
 
    <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/0c247b0b-2f1b-4e75-89d6-9bb688a323f0">
    
+
    <img width="421" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/eeb4b920-cac2-4e12-bf1e-2e3c82cfdbd2">
 
 6. Run the spring boot app
