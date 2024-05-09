@@ -29,6 +29,8 @@ Steps to consume the services.
    <img width="421" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/eeb4b920-cac2-4e12-bf1e-2e3c82cfdbd2">
 
 5. Run the spring boot app
+![SoapUI](https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/3f5307b4-015c-4150-8410-84ceaf0bf430)
+
 
    <img width="901" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/96e29640-2a51-4237-93a6-19299bfc05c8">
 
@@ -40,7 +42,14 @@ Steps to consume the services.
 
    <img width="880" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/495bb06d-0fbe-47bd-9c90-cc1e687d7e96">
 
+8. If you have SoapUI open it and click on SOAP, write the project name and in initial WSDL paste http://localhost:8080/ws/pokemonBankaya.wsdl and click on OK
+
+  ![SoapUI](https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/705ad904-c3e1-4058-97ff-43584966a454)
+
+9. Test the services 
  
+   <img width="1257" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/34a03b29-5481-4500-b43f-49114d573a21">
+  
 
 or
 
