@@ -48,9 +48,13 @@ Steps to consume the services.
  
    <img width="1257" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/34a03b29-5481-4500-b43f-49114d573a21">
   
-11. Open the h2 console go to http://localhost:8080/h2-console and make sure you have the following configuration, the Password is password
+11. Open the h2 console go to http://localhost:8080/h2-console and make sure you have the following configuration, the Password is password and click on Connect 
 
     <img width="559" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/0b1d8966-6108-4ebb-8af4-5e35af712919">
+
+12. Click on the table and then click the green execute button and you can see the request logs.
+
+   <img width="692" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/b026c6f6-2658-48e6-9d5a-fea9521267ac">
 
 
 
