@@ -18,7 +18,7 @@ Steps to consume the services.
 
 4. Open the terminal and run the commands in the root project: 
 * mvn clean
-* mvn compile
+* mvn clean install
 
    <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/01b79d97-3592-402a-973e-0b4bc98aaeeb">
 
@@ -32,12 +32,22 @@ Steps to consume the services.
 
    <img width="901" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/96e29640-2a51-4237-93a6-19299bfc05c8">
 
-6. Test the diferent services with te collection
+6. Open the nexturl in your favorite explorer: http://localhost:8080/ws/pokemonBankaya.wsdl and if you see the wsdl the project works 
+   
+<img width="1227" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/8d3c73d0-eb21-4e1c-a5e4-48fe6692dac4">
+
+6. Test the diferent services with the Postman collection, you can find in src/main/resources/Bankaya pokemon.postman_collection
+7. If you have a soapUI open it and go to http://localhost:8080/ws/pokemonBankaya.wsdl in the your favorite explorer the 
 
 or
 
 After the step 2 you can open the terminal in the proyect and run the docker file the next commands:
 * docker build -t pokemon_bankaya .
-* docker run --rm pokemon_bankaya
+* docker run -d -p 8080:8080 --name pokemon_bankaya pokemon_bankaya
+
+  <img width="1255" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/5232859f-4297-4b7f-9a43-849f0e42a006">
+
+
+
 
 
