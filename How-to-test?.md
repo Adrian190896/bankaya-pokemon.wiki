@@ -44,7 +44,7 @@ Steps to consume the services.
 
 or
 
-After the step 2 you can open the terminal in the proyect and run the docker file the next commands:
+After the step 2 you can open the terminal in the project root and run the docker file the next commands:
 * docker build -t pokemon_bankaya .
 * docker run -d -p 8080:8080 --name pokemon_bankaya pokemon_bankaya
 
