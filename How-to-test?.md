@@ -37,9 +37,7 @@ Steps to consume the services.
    
    <img width="1227" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/8d3c73d0-eb21-4e1c-a5e4-48fe6692dac4">
 
-8. Test the diferent services with the Postman collection
-
-   [Bankaya pokemon.postman_collection.json](https://github.com/Adrian190896/bankaya-pokemon/files/15257339/Bankaya.pokemon.postman_collection.json)
+8. Test the diferent services with the Postman collection: [Bankaya pokemon.postman_collection.json](https://github.com/Adrian190896/bankaya-pokemon/files/15257339/Bankaya.pokemon.postman_collection.json)
 
    <img width="880" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/495bb06d-0fbe-47bd-9c90-cc1e687d7e96">
 
