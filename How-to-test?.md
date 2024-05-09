@@ -8,6 +8,7 @@ Steps to consume the services.
    <img width="455" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/4d6e4b7e-aa7e-4612-93e1-05c0d8f4c7f7">
 
 2. Change to master branch: git checkout master 
+
    <img width="455" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/ee20e686-a625-4957-9624-b6bed18a0e47">
 
 3. Import the project in Springboot (you need to have jdk17 installed in your computer)
