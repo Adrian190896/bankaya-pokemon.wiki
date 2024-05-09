@@ -48,6 +48,11 @@ Steps to consume the services.
  
    <img width="1257" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/34a03b29-5481-4500-b43f-49114d573a21">
   
+11. Open the h2 console go to http://localhost:8080/h2-console and make sure you have the following configuration, the Password is password
+
+    <img width="559" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/0b1d8966-6108-4ebb-8af4-5e35af712919">
+
+
 
 or
 
