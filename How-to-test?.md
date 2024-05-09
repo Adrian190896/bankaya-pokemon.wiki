@@ -14,7 +14,9 @@ Steps to consume the services.
 3. Import the project in Springboot (you need to have jdk17 installed in your computer)
    <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/e358b4c5-e0b3-4fc4-9e15-b36828de279d">
 
-4. Open the terminal and run: mvn clean and mvn compile
+4. Open the terminal and run the commands: 
+* mvn clean
+* mvn compile
    <img width="1259" alt="image" src="https://github.com/Adrian190896/bankaya-pokemon/assets/55713598/01b79d97-3592-402a-973e-0b4bc98aaeeb">
 
 5. Update the project 
@@ -27,7 +29,7 @@ Steps to consume the services.
 
 or
 
-After the step 2 you can open the terminal in the proyect and run the docker file the next comands:
+After the step 2 you can open the terminal in the proyect and run the docker file the next commands:
 * docker build -t pokemon_bankaya .
 * docker run --rm pokemon_bankaya
 
